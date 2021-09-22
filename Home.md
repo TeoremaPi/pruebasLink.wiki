@@ -2,5 +2,5 @@ This wiki contains a guide to add features and improve the performance of a chat
 
 Note: None of the screenshots that appear in this guide belong to the conversations of real users of the application but rather they have been taken from fictitious dialogues designed to illustrate the operation of the software used.
 
-[link to second page](doc:Second-Page)
+[link to second page](Second-Page)
 
